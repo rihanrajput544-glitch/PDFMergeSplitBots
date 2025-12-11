@@ -1,0 +1,19 @@
+{
+    "name": "pdf-telegram-bot",
+    "description": "PDF Split & Merge Telegram Bot",
+    "type": "project",
+    "require": {
+        "php": "^7.4|^8.0",
+        "setasign/fpdi": "^2.3",
+        "ext-gd": "*",
+        "ext-zip": "*",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    }
+}
